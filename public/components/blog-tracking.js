@@ -70,7 +70,7 @@
 
         // Determine CTA type
         var ctaType = null;
-        if (href.indexOf('calendly') !== -1) {
+        if ((href.indexOf('calendly') !== -1 || href.indexOf('calendar.app.google') !== -1)) {
             ctaType = 'calendly';
         } else if (href.indexOf('wa.me') !== -1) {
             ctaType = 'whatsapp';

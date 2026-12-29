@@ -870,7 +870,7 @@ main {
     <link rel="stylesheet" href="styles/nav-unified.css">
     <link rel="stylesheet" href="styles/footer.css">
     <script src="components/nav.js" defer></script>
-    <script src="components/footer.js" defer></script>
+    <script src="components/footer.js?v=2" defer></script>
 </head>
 <body>
 
@@ -1122,7 +1122,7 @@ main {
             
             <div class="divider" id="dividerText">ou converse diretamente</div>
             
-            <a href="https://calendly.com/carlos-andre-alavanka/30min" target="_blank" class="result-cta" id="resultCta">
+            <a href="https://calendar.app.google/j2unZLPXdQe2aVeX8" target="_blank" class="result-cta" id="resultCta">
                 Agendar Conversa →
             </a>
             
@@ -1525,7 +1525,7 @@ updateUI();
         var href = (el.getAttribute('href') || '').toLowerCase();
         var cls = ' ' + (el.className || '') + ' ';
         var params = null;
-        if (href.indexOf('calendly') !== -1) {
+        if ((href.indexOf('calendly') !== -1 || href.indexOf('calendar.app.google') !== -1)) {
             params = { cta_type: 'calendly', page: 'assessment', location: 'results' };
         } else if (href.indexOf('wa.me') !== -1) {
             params = { cta_type: 'whatsapp', page: 'assessment', location: cls.indexOf('whatsapp-float') !== -1 ? 'float' : 'inline' };

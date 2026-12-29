@@ -78,7 +78,7 @@
             + '        </div>'
             + '        <div class="footer-group">'
             + '          <h4>Connect</h4>'
-            + '          <a href="https://calendly.com/carlos-andre-alavanka/30min" target="_blank">Schedule Call</a>'
+            + '          <a href="https://calendar.app.google/j2unZLPXdQe2aVeX8" target="_blank">Schedule Call</a>'
             + '          <a href="https://www.linkedin.com/company/alavanka/" target="_blank" rel="noopener noreferrer">LinkedIn</a>'
             + '          <a href="https://wa.me/5511975341961" target="_blank">WhatsApp</a>'
             + '        </div>'
